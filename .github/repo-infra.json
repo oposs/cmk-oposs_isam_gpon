@@ -10,5 +10,6 @@
   ],
   "release_assets": [
     "oposs_isam_gpon-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Networking"
 }
