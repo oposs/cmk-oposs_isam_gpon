@@ -249,7 +249,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## 0.1.0 - 2026-03-04
 ### New
-- Initial migration from oegig-plugins to Checkmk 2.3.x v2 API
+- Initial migration from the legacy plugin to Checkmk 2.3.x v2 API
 - Linecard check: monitors slot availability and status
 - GPON check: monitors port status, SFP optics, and traffic statistics
 - Graphing definitions for SFP metrics, traffic bytes, and utilization
